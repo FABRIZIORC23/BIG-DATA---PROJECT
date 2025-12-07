@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <AutoCompleteTextView
+        android:id="@+id/spinnerUniversidades"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seleccionar Universidad"
+        android:inputType="none"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etNombreCurso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre del curso"
+        android:padding="12dp"
+        android:layout_marginTop="20dp"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/spinnerHorario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seleccionar Horario"
+        android:inputType="none"
+        android:padding="12dp"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnCrearCurso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Crear Curso"
+        android:layout_marginTop="30dp"
+        android:padding="12dp"/>
+
+</LinearLayout>

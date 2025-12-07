@@ -1,0 +1,18 @@
+[
+  { "nombre": "Universidad Nacional Mayor de San Marcos", "abreviatura": "UNMSM", "tipo": "Pública" },
+  { "nombre": "Pontificia Universidad Católica del Perú", "abreviatura": "PUCP", "tipo": "Privada" },
+  { "nombre": "Universidad Peruana de Ciencias Aplicadas", "abreviatura": "UPC", "tipo": "Privada" },
+  { "nombre": "Universidad de Lima", "abreviatura": "ULima", "tipo": "Privada" },
+  { "nombre": "Universidad Nacional de Ingeniería", "abreviatura": "UNI", "tipo": "Pública" },
+  { "nombre": "Universidad Nacional Agraria La Molina", "abreviatura": "UNALM", "tipo": "Pública" },
+  { "nombre": "Universidad Peruana Cayetano Heredia", "abreviatura": "UPCH", "tipo": "Privada" },
+  { "nombre": "Universidad del Pacífico", "abreviatura": "UP", "tipo": "Privada" },
+  { "nombre": "Universidad Nacional Federico Villarreal", "abreviatura": "UNFV", "tipo": "Pública" },
+  { "nombre": "Universidad César Vallejo", "abreviatura": "UCV", "tipo": "Privada" },
+  { "nombre": "Universidad Continental", "abreviatura": "UC", "tipo": "Privada" },
+  { "nombre": "Universidad San Ignacio de Loyola", "abreviatura": "USIL", "tipo": "Privada" },
+  { "nombre": "Universidad Andina del Cusco", "abreviatura": "UAC", "tipo": "Privada" },
+  { "nombre": "Universidad Tecnológica del Perú", "abreviatura": "UTP", "tipo": "Privada" },
+  { "nombre": "Universidad Nacional del Altiplano", "abreviatura": "UNA", "tipo": "Pública" },
+  { "nombre": "Universidad Nacional de San Antonio Abad del Cusco", "abreviatura": "UNSAAC", "tipo": "Pública" }
+]

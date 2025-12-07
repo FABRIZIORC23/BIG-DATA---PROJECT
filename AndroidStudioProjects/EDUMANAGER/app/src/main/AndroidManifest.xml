@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.edumanager">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EDUMANAGER">
+
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAUsa9qacPUkkamtQeHrglfG_W--KWh2_Y" />
+
+        <!-- Launcher -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Registro -->
+        <activity android:name=".RegistroActivity" android:exported="true"/>
+
+        <!-- Control de flujo según rol -->
+        <activity android:name=".RoleControllerActivity" android:exported="true"/>
+
+        <!-- ⭐ NUEVA: Configurar perfil después del login -->
+        <activity android:name=".SetupPerfilActivity" android:exported="true"/>
+
+        <!-- Dashboards -->
+        <activity android:name=".DashboardProfesorActivity" android:exported="true"/>
+        <activity android:name=".DashboardEstudianteActivity" android:exported="true"/>
+
+        <!-- Otras actividades -->
+        <activity android:name=".SettingsActivity" android:exported="false"/>
+        <activity android:name=".AddCourseActivity" android:exported="false"/>
+        <activity android:name=".AddAssignmentActivity" android:exported="false"/>
+        <activity android:name=".AddScheduleActivity" android:exported="false"/>
+        <activity android:name=".ListaEstudiantesActivity" android:exported="true"/>
+        <activity android:name=".AsistenciasProfesorActivity" android:exported="true"/>
+        <activity android:name=".HorarioUniversidadActivityProf" android:exported="true"/>
+        <activity android:name=".CargarUniversidadesActivity" android:exported="true"/>
+
+        <!-- Broadcast Receivers -->
+        <receiver android:name=".utils.NotificationHelper$AssignmentNotificationReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Services -->
+        <service android:name=".services.LocationService" android:enabled="true" android:exported="false" />
+
+    </application>
+
+</manifest>

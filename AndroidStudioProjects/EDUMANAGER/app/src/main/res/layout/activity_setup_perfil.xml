@@ -1,0 +1,97 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Foto de Perfil -->
+        <ImageView
+            android:id="@+id/ivProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@mipmap/ic_launcher_round"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnUploadPhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Subir Foto"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Mapa para Ubicación -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona tu ubicación"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/mapContainer"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Universidad -->
+        <AutoCompleteTextView
+            android:id="@+id/spinnerUniversidad"
+            android:hint="Universidad"
+            android:inputType="none"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- PROFESOR: carga laboral -->
+        <AutoCompleteTextView
+            android:id="@+id/spinnerCarga"
+            android:hint="Carga laboral"
+            android:visibility="gone"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- PROFESOR: cursos -->
+        <EditText
+            android:id="@+id/etCursosProfesor"
+            android:hint="Cursos que dictas (separados por comas)"
+            android:visibility="gone"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ESTUDIANTE: carrera -->
+        <EditText
+            android:id="@+id/etCarrera"
+            android:hint="Carrera"
+            android:visibility="gone"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ESTUDIANTE: ciclo -->
+        <EditText
+            android:id="@+id/etCiclo"
+            android:hint="Ciclo actual"
+            android:inputType="number"
+            android:visibility="gone"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Guardar -->
+        <Button
+            android:id="@+id/btnGuardarPerfil"
+            android:text="Guardar Perfil"
+            android:layout_marginTop="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+</ScrollView>

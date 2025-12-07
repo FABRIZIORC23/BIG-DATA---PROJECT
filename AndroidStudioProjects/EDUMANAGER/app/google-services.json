@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "618529220683",
+    "project_id": "medisound-14917",
+    "storage_bucket": "medisound-14917.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618529220683:android:904868bc729a4a32eac5ce",
+        "android_client_info": {
+          "package_name": "com.example.edumanager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "618529220683-thf7tg095ahmo69686fibi6tl4n9l18e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.edumanager",
+            "certificate_hash": "459c62f4db56093a69e1cae82632a7d9995e290c"
+          }
+        },
+        {
+          "client_id": "618529220683-gvua103iptdamnt48l4b8hv2ld0b07an.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUsa9qacPUkkamtQeHrglfG_W--KWh2_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "618529220683-gvua103iptdamnt48l4b8hv2ld0b07an.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
